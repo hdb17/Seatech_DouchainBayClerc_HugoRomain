@@ -5,6 +5,7 @@
 #include "IO.h"
 #include "timer.h"
 #include "PWM.h"
+#include "ADC.h"
 
 
 
@@ -14,6 +15,8 @@ int main (void){
     InitTimer1();
     InitTimer23();
     InitPWM();
+    InitADC1();
+    
     PWMSetSpeedConsigne(10, MOTEUR_GAUCHE);
     PWMSetSpeedConsigne(10, MOTEUR_DROIT);
     LED_BLANCHE_1 = 1;
